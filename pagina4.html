@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>No Violencia</title>
+
+<style>
+
+
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background:linear-gradient(to bottom, #ffdede, #fff5f5);
+    text-align:center;
+    color:#333;
+}
+
+header{
+    background-color:#8b0000;
+    color:white;
+    padding:25px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1{
+    margin:0;
+    font-size:42px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.contenedor{
+    padding:40px 20px;
+}
+
+.contenedor img{
+    width:75%;
+    max-width:650px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    transition:0.4s;
+}
+
+.contenedor img:hover{
+    transform:scale(1.03);
+}
+
+.mensaje{
+    font-size:20px;
+    max-width:800px;
+    margin:30px auto;
+    line-height:1.8;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.frase{
+    margin:40px auto;
+    font-size:26px;
+    color:#8b0000;
+    font-style:italic;
+    font-weight:bold;
+}
+
+.tarjetas{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.tarjeta{
+    background:white;
+    width:250px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.tarjeta:hover{
+    transform:translateY(-8px);
+}
+
+.tarjeta h3{
+    color:#8b0000;
+    font-size:24px;
+}
+
+.botones{
+    margin-top:50px;
+}
+
+/* BOTÓN MEJORADO */
+.btn-volver{
+    background:linear-gradient(45deg, #8b0000, #d10000);
+    color:white;
+    padding:16px 40px;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    border-radius:50px;
+    transition:0.4s;
+    box-shadow:0 8px 20px rgba(139,0,0,0.4);
+    display:inline-block;
+    position:relative;
+    overflow:hidden;
+}
+
+.btn-volver::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:rgba(255,255,255,0.3);
+    transform:skewX(-25deg);
+    transition:0.6s;
+}
+
+.btn-volver:hover::before{
+    left:120%;
+}
+
+.btn-volver:hover{
+    transform:translateY(-5px) scale(1.05);
+    box-shadow:0 12px 25px rgba(139,0,0,0.5);
+    background:linear-gradient(45deg, #a00000, #ff1a1a);
+}
+
+footer{
+    margin-top:50px;
+    background:#5a1f1f;
+    color:white;
+    padding:20px;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<header>
+    <h1>No a la Violencia</h1>
+    <p>Promovamos el respeto, la empatía y la paz</p>
+</header>
+
+<div class="contenedor">
+
+       <img src="Alexia.jpg" alt="No violencia">
+
+        <div class="mensaje">
+        La no violencia promueve el respeto, la empatía y la resolución pacífica de conflictos.
+        Construyamos un entorno donde el diálogo y la comprensión sean siempre la primera opción.
+        Cada acción positiva puede cambiar la vida de alguien.
+    </div>
+
+       <div class="frase">
+        "La paz comienza con una sonrisa." 
+    </div>
+   
+    <div class="botones">
+        <a href="index.html" class="btn-volver">
+            Volver a la primera página
+        </a>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 | Proyecto Escolar sobre la No Violencia
+</footer>
+
+</body>
+</html>
